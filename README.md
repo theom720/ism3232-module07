@@ -1,6 +1,6 @@
 # Kore Support Agent
 
-[![Demo video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Demo video](https://img.youtube.com/vi/pWzYhfzR83g/0.jpg)](https://www.youtube.com/watch?v=pWzYhfzR83g)
 
 ## What it does
 Kore sells high-end consumer GPUs (the K-series) online. Because stock is limited and a
